@@ -40,9 +40,8 @@ A separate management console supports authorized staff in managing learning con
 | --- | --- |
 | [engolearn-frontend](https://github.com/engolearn-platform/engolearn-frontend) | Learner-facing web application, management console, UI and API integration. |
 | [engolearn-backend](https://github.com/engolearn-platform/engolearn-backend) | Business modules, REST APIs, AI orchestration, authentication, persistence, and integrations. |
-| [engolearn-business-docs-and-tools](https://github.com/engolearn-platform/engolearn-business-docs-and-tools) | Business requirements, use cases, design documentation, and document-generation tools. |
 
-For local development, begin with the backend setup guide, then follow the frontend setup guide. Business specifications and modeling conventions are maintained in the documentation repository.
+For local development, begin with the backend setup guide, then follow the frontend setup guide.
 
 ## System architecture
 
@@ -72,7 +71,7 @@ The frontend is hosted on Vercel and the backend on Render. MongoDB Atlas and Qd
 
 ## Project context
 
-EngoLearn is a university software engineering team project, developed through business analysis, system design, implementation, testing, and deployment. The repositories preserve both the application and the engineering documentation behind it.
+EngoLearn is a university software engineering team project, developed through business analysis, system design, implementation, testing, and deployment.
 
 <p align="center">
   <a href="https://engolearn.vercel.app/"><strong>Explore EngoLearn</strong></a>
